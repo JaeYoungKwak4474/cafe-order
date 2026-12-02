@@ -3,7 +3,7 @@ import type { MenuItem } from "../types.ts";
 
 // store의 모양 — 담은 메뉴의 배열(cart)과 바꾸는 함수 셋
 type CartState = {
-  cart: CartState;
+  cart: MenuItem[];
   addToCart: (menu: MenuItem) => void;
   removeFromCart: (index: number) => void;
   clearCart: () => void;
