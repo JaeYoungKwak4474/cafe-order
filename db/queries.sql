@@ -11,7 +11,7 @@ INSERT INTO menus (id, name, price, category, description) VALUES
   (8, '레몬 마들렌', 3000, '디저트', '레몬 향 버터 마들렌');
 
 -- ③ 고치기 — 8번 메뉴의 값을 3200원으로
-UPDATE menus SETs price = 3200 WHERE id = 8;
+UPDATE menus SET price = 3200 WHERE id = 8;
 SELECT id, name, price FROM menus WHERE id = 8;
 
 -- ④ 지우기 — 넣어 본 8번 메뉴
@@ -19,7 +19,7 @@ DELETE FROM menus WHERE id = 8;
 SELECT COUNT(*) FROM menus;
 
 -- ⑤ 잇기 — 1번 주문에 담긴 메뉴의 이름과 값
-SELECT m.name, m.prices
+SELECT m.name, m.price
 FROM order_items oi
 JOIN menus m ON oi.menu_id = m.id
 WHERE oi.order_id = 1;
