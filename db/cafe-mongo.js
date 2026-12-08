@@ -49,5 +49,3 @@ db.menus.updateOne({ name: "아메리카노" }, { $set: { price: 4200 } })
 // ⑥ 지우기 — 유자차를 지우고 남은 메뉴 수
 db.menus.deleteOne({ name: "유자차" })
 db.menus.countDocuments({})
-
-// 모바일 핫스팟 인터넷 IP issue로 클러스터 접속이 안되고 있습니다. 추후 카페에서 접속시 업로드 하겠습니다.
