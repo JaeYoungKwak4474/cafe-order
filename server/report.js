@@ -4,7 +4,7 @@ import path from 'node:path';
 import { formatMenu } from './format.js';
 
 // ① 읽기 — 카페 앱(React)이 쓰는 public/menus.json을 배열로
-const menusPath = path.	join('..', 'public', 'menus.json');
+const menusPath = path.join('..', 'public', 'menus.json');
 const text = fs.readFileSync(menusPath, 'utf8');
 const menus = JSON.parse(text);
 console.log(`${menusPath}에서 메뉴 ${menus.length}가지를 읽었습니다`);
