@@ -37,4 +37,6 @@ npm run dev
 - [x] DAY50 메뉴와 주문 API 만들기 — server/app.js(Express) : GET /menus · /menus/:id · ?max= · /orders, POST /orders
 - [x] DAY51 미들웨어와 라우터 분리 — server : 요청 로그 · CORS · express.Router · 응답 형식 { data } · { error }
 - [x] DAY52 메뉴와 주문을 모델로 — db/orm(TypeScript : 표의 모양 interface · Sequelize 모델 · 관계 · findAll · create · update · destroy · include)
-- [ ] DAY53 메뉴와 주문을 MySQL에 저장하기 — server(TypeScript) : Sequelize 모델(Menu · Order · OrderItem)로 oz_cafe 읽고 쓰기
+- [x] DAY53 메뉴와 주문을 MySQL에 저장하기 — server(TypeScript) : Sequelize 모델(Menu · Order · OrderItem)로 oz_cafe 읽고 쓰기
+- [x] DAY54 메뉴와 주문을 Mongoose 모델로 — db/odm(TypeScript : 문서의 모양 interface · Schema · model · validate · connect · create · updateOne · deleteOne)
+- [ ] DAY55 회원가입 · 로그인과 내 주문 — server(TypeScript) : bcryptjs · JWT · requireAuth(req.user의 타입), 남의 주문은 403
